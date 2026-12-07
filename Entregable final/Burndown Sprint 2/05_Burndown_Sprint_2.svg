@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="520" viewBox="0 0 960 520" role="img" aria-labelledby="title desc">
+  <title id="title">Burndown Sprint 2</title>
+  <desc id="desc">Línea ideal de 42 puntos a cero entre el 17 de noviembre y el 4 de diciembre. Hito observado el 2 de diciembre: código implementado según inspección, cero puntos pendientes por codificar; aceptación formal pendiente.</desc>
+  <rect width="960" height="520" rx="24" fill="#fffaf7"/>
+  <g transform="translate(870 7) scale(.42)"><circle cx="64" cy="64" r="61" fill="#f2e0d2"/><path d="M21 54a47 47 0 0 1 75-29l9-9 3 27-27-1 9-9a36 36 0 0 0-58 22" fill="#922b40"/><path d="M107 74a47 47 0 0 1-75 29l-9 9-3-27 27 1-9 9a36 36 0 0 0 58-22" fill="#a76243"/><path d="M45 41h38v31H45zM51 72v28M77 72v28M45 102h38" fill="none" stroke="#43242a" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="64" y="54" fill="#35131f" font-family="Segoe UI,Arial,sans-serif" font-size="27" font-weight="700">Burndown · Sprint 2</text>
+  <text x="64" y="82" fill="#765f5a" font-family="Segoe UI,Arial,sans-serif" font-size="14">17 nov–4 dic 2026 · 42 puntos · corte documental 2 dic</text>
+  <g stroke="#eadbd4" stroke-width="1"><line x1="110" y1="115" x2="830" y2="115"/><line x1="110" y1="174" x2="830" y2="174"/><line x1="110" y1="232" x2="830" y2="232"/><line x1="110" y1="291" x2="830" y2="291"/><line x1="110" y1="350" x2="830" y2="350"/></g>
+  <g fill="#806a65" font-family="Segoe UI,Arial,sans-serif" font-size="12" text-anchor="end"><text x="95" y="119">42</text><text x="95" y="178">31.5</text><text x="95" y="236">21</text><text x="95" y="295">10.5</text><text x="95" y="354">0</text></g>
+  <g stroke="#9c8a83" stroke-width="1.5"><line x1="110" y1="115" x2="110" y2="350"/><line x1="110" y1="350" x2="830" y2="350"/></g>
+  <polyline points="110,115 165,133 221,151 276,169 332,187 387,205 443,223 498,241 554,259 609,277 665,295 720,313 775,331 830,350" fill="none" stroke="#a02f47" stroke-width="4" stroke-dasharray="10 8" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="720" y1="350" x2="720" y2="115" stroke="#a76243" stroke-width="1.5" stroke-dasharray="5 6" opacity=".65"/>
+  <circle cx="720" cy="350" r="9" fill="#a76243" stroke="#fff" stroke-width="3"/>
+  <g fill="#806a65" font-family="Segoe UI,Arial,sans-serif" font-size="12" text-anchor="middle"><text x="110" y="378">17 nov</text><text x="332" y="378">24 nov</text><text x="554" y="378">30 nov</text><text x="720" y="398">2 dic</text><text x="830" y="378">4 dic</text></g>
+  <text x="480" y="326" fill="#a76243" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="700">Snapshot: implementación en código observada</text>
+  <text x="480" y="345" fill="#765f5a" font-family="Segoe UI,Arial,sans-serif" font-size="12">0 pts por codificar; aceptación/DoD pendientes de confirmar</text>
+  <rect x="110" y="430" width="20" height="4" rx="2" fill="#a02f47"/><text x="140" y="436" fill="#604d48" font-family="Segoe UI,Arial,sans-serif" font-size="13">Ideal (distribución uniforme; referencia)</text>
+  <circle cx="430" cy="432" r="7" fill="#a76243"/><text x="447" y="436" fill="#604d48" font-family="Segoe UI,Arial,sans-serif" font-size="13">Snapshot de código al 2 dic (no es aceptación formal)</text>
+  <text x="110" y="482" fill="#806a65" font-family="Segoe UI,Arial,sans-serif" font-size="12">No hay registro diario de avance; por eso no se muestra una línea “real” inventada.</text>
+</svg>

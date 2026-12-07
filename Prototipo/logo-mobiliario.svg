@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
+  <title id="title">Gestión y Control de Mobiliario</title>
+  <desc id="desc">Silla dentro de un ciclo de gestión en tonos guinda y terracota.</desc>
+  <circle cx="64" cy="64" r="61" fill="#f2e0d2"/>
+  <path d="M21 54a47 47 0 0 1 75-29l9-9 3 27-27-1 9-9a36 36 0 0 0-58 22" fill="#922b40"/>
+  <path d="M107 74a47 47 0 0 1-75 29l-9 9-3-27 27 1-9 9a36 36 0 0 0 58-22" fill="#a76243"/>
+  <path d="M45 41h38v31H45zM51 72v28M77 72v28M45 102h38" fill="none" stroke="#43242a" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

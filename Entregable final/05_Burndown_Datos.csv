@@ -1,0 +1,27 @@
+Sprint,Fecha,Tipo,Restante_puntos,Fuente
+Sprint 1,2026-10-13,Ideal,11,Inicio planeado
+Sprint 1,2026-10-14,Ideal,9.78,Distribución lineal ideal; no es dato real
+Sprint 1,2026-10-15,Ideal,8.56,Distribución lineal ideal; no es dato real
+Sprint 1,2026-10-16,Ideal,7.33,Distribución lineal ideal; no es dato real
+Sprint 1,2026-10-19,Ideal,6.11,Distribución lineal ideal; no es dato real
+Sprint 1,2026-10-20,Ideal,4.89,Distribución lineal ideal; no es dato real
+Sprint 1,2026-10-21,Ideal,3.67,Distribución lineal ideal; no es dato real
+Sprint 1,2026-10-22,Ideal,2.44,Distribución lineal ideal; no es dato real
+Sprint 1,2026-10-23,Ideal,1.22,Distribución lineal ideal; no es dato real
+Sprint 1,2026-10-26,Ideal,0,Fin de la línea ideal; no es dato real
+Sprint 1,2026-10-27,Hito real,0,Cierre de trabajo: 11 puntos completados en prototipo
+Sprint 2,2026-11-17,Ideal,42,Inicio planeado
+Sprint 2,2026-11-18,Ideal,38.77,Distribución lineal ideal; no es dato real
+Sprint 2,2026-11-19,Ideal,35.54,Distribución lineal ideal; no es dato real
+Sprint 2,2026-11-20,Ideal,32.31,Distribución lineal ideal; no es dato real
+Sprint 2,2026-11-23,Ideal,29.08,Distribución lineal ideal; no es dato real
+Sprint 2,2026-11-24,Ideal,25.85,Distribución lineal ideal; no es dato real
+Sprint 2,2026-11-25,Ideal,22.62,Distribución lineal ideal; no es dato real
+Sprint 2,2026-11-26,Ideal,19.38,Distribución lineal ideal; no es dato real
+Sprint 2,2026-11-27,Ideal,16.15,Distribución lineal ideal; no es dato real
+Sprint 2,2026-11-30,Ideal,12.92,Distribución lineal ideal; no es dato real
+Sprint 2,2026-12-01,Ideal,9.69,Distribución lineal ideal; no es dato real
+Sprint 2,2026-12-02,Ideal,6.46,Distribución lineal ideal; no es dato real
+Sprint 2,2026-12-03,Ideal,3.23,Distribución lineal ideal; no es dato real
+Sprint 2,2026-12-04,Ideal,0,Fin de la línea ideal; no es dato real
+Sprint 2,2026-12-02,Hito de implementación observado,0,Inspección de aplicación; aceptación formal por verificar

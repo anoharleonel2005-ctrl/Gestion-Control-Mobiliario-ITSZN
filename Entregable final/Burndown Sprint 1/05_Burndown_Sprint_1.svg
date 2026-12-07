@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="520" viewBox="0 0 960 520" role="img" aria-labelledby="title desc">
+  <title id="title">Burndown Sprint 1</title>
+  <desc id="desc">Línea ideal de 11 puntos a cero para el 26 de octubre. Único hito real: cero puntos restantes al cierre de trabajo reportado el 27 de octubre; no hay datos diarios.</desc>
+  <rect width="960" height="520" rx="24" fill="#fffaf7"/>
+  <g transform="translate(870 7) scale(.42)"><circle cx="64" cy="64" r="61" fill="#f2e0d2"/><path d="M21 54a47 47 0 0 1 75-29l9-9 3 27-27-1 9-9a36 36 0 0 0-58 22" fill="#922b40"/><path d="M107 74a47 47 0 0 1-75 29l-9 9-3-27 27 1-9 9a36 36 0 0 0 58-22" fill="#a76243"/><path d="M45 41h38v31H45zM51 72v28M77 72v28M45 102h38" fill="none" stroke="#43242a" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="64" y="54" fill="#35131f" font-family="Segoe UI,Arial,sans-serif" font-size="27" font-weight="700">Burndown · Sprint 1</text>
+  <text x="64" y="82" fill="#765f5a" font-family="Segoe UI,Arial,sans-serif" font-size="14">13–26 oct 2026 · 11 puntos · la serie real diaria no está disponible</text>
+  <g stroke="#eadbd4" stroke-width="1"><line x1="110" y1="115" x2="830" y2="115"/><line x1="110" y1="174" x2="830" y2="174"/><line x1="110" y1="232" x2="830" y2="232"/><line x1="110" y1="291" x2="830" y2="291"/><line x1="110" y1="350" x2="830" y2="350"/></g>
+  <g fill="#806a65" font-family="Segoe UI,Arial,sans-serif" font-size="12" text-anchor="end"><text x="95" y="119">12</text><text x="95" y="178">9</text><text x="95" y="236">6</text><text x="95" y="295">3</text><text x="95" y="354">0</text></g>
+  <g stroke="#9c8a83" stroke-width="1.5"><line x1="110" y1="115" x2="110" y2="350"/><line x1="110" y1="350" x2="830" y2="350"/></g>
+  <polyline points="110,135 179,159 248,183 317,207 386,231 455,255 524,279 593,303 662,327 731,350" fill="none" stroke="#a02f47" stroke-width="4" stroke-dasharray="10 8" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="800" cy="350" r="8" fill="#a76243" stroke="#fff" stroke-width="3"/>
+  <g fill="#806a65" font-family="Segoe UI,Arial,sans-serif" font-size="12" text-anchor="middle"><text x="110" y="378">13 oct</text><text x="317" y="378">16 oct</text><text x="524" y="378">21 oct</text><text x="731" y="378">26 oct</text><text x="800" y="398">27 oct</text></g>
+  <text x="550" y="326" fill="#a76243" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="700">Cierre reportado: 11 pts completados</text>
+  <rect x="110" y="430" width="20" height="4" rx="2" fill="#a02f47"/><text x="140" y="436" fill="#604d48" font-family="Segoe UI,Arial,sans-serif" font-size="13">Ideal (distribución uniforme; referencia)</text>
+  <circle cx="430" cy="432" r="7" fill="#a76243"/><text x="447" y="436" fill="#604d48" font-family="Segoe UI,Arial,sans-serif" font-size="13">Único hito real documentado</text>
+  <text x="110" y="482" fill="#806a65" font-family="Segoe UI,Arial,sans-serif" font-size="12">El hito de cierre es del 27 oct, un día después del fin planeado; no se interpoló avance diario.</text>
+</svg>
